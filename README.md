@@ -4,7 +4,7 @@
 
 A collection of pixels, ideas, experiments, and things that probably started with a *"what if?"*
 
-Welcome to **[qurikly.me](https://qurikly.me)** — a small space on the ever-growing internet where technology gets a little creative and curiosity gets room to wander.
+Welcome to **[quirkly.me](http://quirkly.me/)** — a small space on the ever-growing internet where technology gets a little creative and curiosity gets room to wander.
 
 Part digital playground, part personal space, and part work in progress. There's no particular theme to follow, no grand formula to crack. Just things worth making, discovering, and sharing.
 
