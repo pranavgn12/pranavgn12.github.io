@@ -28,5 +28,5 @@ No heavyweight frameworks. No elaborate machinery. Just a few web technologies b
 <p align="center">
   <i>Somewhere between logic and imagination, things get interesting.</i>
   <br/><br/>
-  ✦ Built on the internet, powered by curiosity. ✦
+  ✦ powered by curiosity. ✦
 </p>
